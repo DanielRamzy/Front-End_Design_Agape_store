@@ -1,6 +1,6 @@
 # Agape Streetwear: Storefront Front-End
 
-A landing page and storefront design for **Agape**, a Christian streetwear brand selling premium hoodies. Clean, minimal design in forest green, charcoal and sand, with a full-screen hero, a product collection, an about section and a contact call-to-action.
+A landing page and storefront design for **Agape**, a streetwear brand about unconditional love, selling premium hoodies. Clean, minimal design in forest green, charcoal and sand, with a full-screen hero, a product collection, an about section and a contact call-to-action.
 
 ![Agape Streetwear home page](docs/screenshot.png)
 

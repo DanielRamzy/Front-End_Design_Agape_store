@@ -12,7 +12,7 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-bold mb-4">AGAPE</h3>
             <p className="text-sm opacity-80 mb-6">
-              Premium Christian streetwear for the modern believer. Walk by faith, not by sight.
+              Premium streetwear for people who lead with love.
             </p>
             <div className="flex gap-4">
               <a
@@ -117,7 +117,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>123 Faith Street, Hope City, HC 12345</span>
+                <span>123 Love Street, Hope City, HC 12345</span>
               </li>
             </ul>
           </div>

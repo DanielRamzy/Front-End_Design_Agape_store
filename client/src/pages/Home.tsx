@@ -6,37 +6,37 @@ import Footer from '@/components/Footer';
 import { Button } from '@/components/ui/button';
 
 /**
- * Agape Streetwear - Modern Minimalist Spirituality Design
- * Premium Christian hoodie brand with clean aesthetics and faith-forward messaging
+ * Agape Streetwear - Modern Minimalist Design
+ * Premium hoodie brand with clean aesthetics and a message of love
  */
 
 const products = [
   {
     id: '1',
-    name: 'Walk By Faith',
+    name: 'Lead With Love',
     description: 'Forest green oversized hoodie with minimalist back graphic. Perfect for everyday wear.',
     price: 79,
     image:
-      'https://d2xsxph8kpxj0f.cloudfront.net/310519663455365665/Y6i9Lf2Bhj9QkNdduFfU2n/hoodie_forest_green_e4bc19aa.jpg',
+      '/images/hoodie-lead-with-love.jpg',
     colors: ['#2D5016', '#1A1A1A', '#E8DCC8'],
     featured: true,
   },
   {
     id: '2',
-    name: 'Grace',
-    description: 'Sand beige hoodie with embroidered olive branch. Comfort meets spirituality.',
+    name: 'Tender',
+    description: 'Sand beige hoodie with embroidered olive branch. Comfort meets care.',
     price: 79,
     image:
-      'https://d2xsxph8kpxj0f.cloudfront.net/310519663455365665/Y6i9Lf2Bhj9QkNdduFfU2n/hoodie_sand_11f4885f.jpg',
+      '/images/hoodie-tender.jpg',
     colors: ['#E8DCC8', '#2D5016', '#F5F5F0'],
   },
   {
     id: '3',
-    name: 'Selah',
-    description: 'Charcoal grey hoodie with elegant serif typography and psalm reference.',
+    name: 'Always',
+    description: 'Charcoal grey hoodie with elegant serif typography. Made with love, meant to last.',
     price: 79,
     image:
-      'https://d2xsxph8kpxj0f.cloudfront.net/310519663455365665/Y6i9Lf2Bhj9QkNdduFfU2n/hoodie_charcoal_3b3bb26c.jpg',
+      '/images/hoodie-always.jpg',
     colors: ['#2C2C2C', '#2D5016', '#E8DCC8'],
   },
 ];
@@ -48,9 +48,9 @@ export default function Home() {
 
       {/* Hero Section */}
       <HeroSection
-        image="https://d2xsxph8kpxj0f.cloudfront.net/310519663455365665/Y6i9Lf2Bhj9QkNdduFfU2n/agape_hero_7955c4cb.jpg"
-        title="Walk By Faith"
-        subtitle="Premium Christian streetwear for the modern believer. Wear your faith with confidence and style."
+        image="/images/hero.jpg"
+        title="Lead With Love"
+        subtitle="Premium streetwear for people who lead with love. Wear your heart with confidence and style."
         cta="Explore Collection"
       />
 
@@ -69,7 +69,7 @@ export default function Home() {
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Each piece is thoughtfully designed with premium materials and meaningful messages
-              that inspire faith and confidence in your daily journey.
+              that inspire love and confidence in your daily journey.
             </p>
           </motion.div>
 
@@ -113,15 +113,14 @@ export default function Home() {
                 About Agape
               </h2>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                Agape means unconditional love, the foundation of our brand. We believe that faith
-                should be visible, bold, and beautiful. Our mission is to create premium Christian
-                apparel that empowers believers to express their faith authentically in the modern
-                world.
+                Agape means unconditional love, the foundation of our brand. We believe that love
+                should be visible, bold, and beautiful. Our mission is to create premium apparel
+                that empowers people to express their love authentically in the modern world.
               </p>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
                 Every hoodie is crafted with intention, using sustainable materials and ethical
                 manufacturing practices. We are not just selling clothes; we are creating a community
-                of believers who walk by faith, not by sight.
+                of people who lead with love, every day.
               </p>
               <Button
                 variant="outline"
@@ -144,7 +143,7 @@ export default function Home() {
                 <div className="text-center">
                   <div className="text-6xl font-bold text-primary/20 mb-4">A</div>
                   <p className="text-primary text-lg font-semibold">Agape Streetwear</p>
-                  <p className="text-muted-foreground text-sm mt-2">Walk By Faith</p>
+                  <p className="text-muted-foreground text-sm mt-2">Lead With Love</p>
                 </div>
               </div>
             </motion.div>
@@ -174,15 +173,15 @@ export default function Home() {
                 icon: '✨',
               },
               {
-                title: 'Authentic Faith',
+                title: 'Authentic Love',
                 description:
-                  'Our designs are meaningful, never preachy. We celebrate faith with style and subtlety.',
-                icon: '✝️',
+                  'Our designs are meaningful, never loud. We celebrate love with style and subtlety.',
+                icon: '❤️',
               },
               {
                 title: 'Community',
                 description:
-                  'We build a community of believers who support each other and walk together in faith.',
+                  'We build a community of people who support each other and look after one another.',
                 icon: '🤝',
               },
             ].map((value, index) => (
@@ -213,10 +212,10 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Ready to Walk By Faith?
+              Ready to Lead With Love?
             </h2>
             <p className="text-lg opacity-90 max-w-2xl mx-auto mb-8">
-              Join our community and express your faith with premium Christian streetwear.
+              Join our community and share your love with premium streetwear.
             </p>
             <Button
               size="lg"
